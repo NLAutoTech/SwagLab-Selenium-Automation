@@ -135,4 +135,4 @@ Tests in the `External` group (About link and footer social links) open third-pa
 ## Author
 
 **Your Name**
-[LinkedIn](https://www.linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/nidhi-lad-622889268/) | [GitHub](https://github.com/NLAutoTech)
